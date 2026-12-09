@@ -8,14 +8,14 @@ body:
   hash: sha256:823891ab00d580b5d7d0200e76f4dedd844b33341d3b9ab0353697c71756affe
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經文句卷第十下, id: KR6d0014_T_010b-juan-start, juan_n: 010b, jhead: 妙法蓮華經文句卷第十下}
-  - {type: 品, offset: 7, content: 釋如來神力品, id: KR6d0014_T_010b-mulu-1, level: '1'}
-  - {type: 品, offset: 1172, content: 釋囑累品, id: KR6d0014_T_010b-mulu-2, level: '1'}
-  - {type: 品, offset: 1937, content: 釋藥王菩薩本事品, id: KR6d0014_T_010b-mulu-3, level: '1'}
-  - {type: 品, offset: 3422, content: 釋妙音菩薩品, id: KR6d0014_T_010b-mulu-4, level: '1'}
-  - {type: 品, offset: 4472, content: 釋觀世音菩薩普門品, id: KR6d0014_T_010b-mulu-5, level: '1'}
-  - {type: 品, offset: 6893, content: 釋陀羅尼品, id: KR6d0014_T_010b-mulu-6, level: '1'}
-  - {type: 品, offset: 7552, content: 釋妙莊嚴王本事品, id: KR6d0014_T_010b-mulu-7, level: '1'}
-  - {type: 品, offset: 8728, content: 釋普賢菩薩勸發品, id: KR6d0014_T_010b-mulu-8, level: '1'}
+  - {type: 'cbeta:mulu', offset: 7, content: 釋如來神力品, id: KR6d0014_T_010b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 1172, content: 釋囑累品, id: KR6d0014_T_010b-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 1937, content: 釋藥王菩薩本事品, id: KR6d0014_T_010b-mulu-3, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 3422, content: 釋妙音菩薩品, id: KR6d0014_T_010b-mulu-4, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 4472, content: 釋觀世音菩薩普門品, id: KR6d0014_T_010b-mulu-5, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6893, content: 釋陀羅尼品, id: KR6d0014_T_010b-mulu-6, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7552, content: 釋妙莊嚴王本事品, id: KR6d0014_T_010b-mulu-7, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 8728, content: 釋普賢菩薩勸發品, id: KR6d0014_T_010b-mulu-8, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 10598, content: 妙法蓮華經文句卷第十下, id: KR6d0014_T_010b-juan-end, juan_n: 010b, jhead: 妙法蓮華經文句卷第十下}
 metadata:
   title: 妙法蓮華經文句
@@ -25,4 +25,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1718.xml
     old_id: T34n1718
-hash: sha256:51fed20fdf8ecc1c24005735a03d3b72e5814b08cf4e44a99969d6f991f5d2a5
+hash: sha256:2b97455f2e3063d6a04ee869094318ad5919101f48b9185759830f5ec74eedaf

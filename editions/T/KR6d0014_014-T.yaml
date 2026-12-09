@@ -8,8 +8,8 @@ body:
   hash: sha256:fef3181083e85462511877d36686e408c8d62591dff6ee440b1cdaf3e283a26b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經文句卷第七上, id: KR6d0014_T_007a-juan-start, juan_n: 007a, jhead: 妙法蓮華經文句卷第七上}
-  - {type: 品, offset: 7, content: 釋藥草喻品, id: KR6d0014_T_007a-mulu-1, level: '1'}
-  - {type: 品, offset: 9266, content: 釋授記品, id: KR6d0014_T_007a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 7, content: 釋藥草喻品, id: KR6d0014_T_007a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 9266, content: 釋授記品, id: KR6d0014_T_007a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 10453, content: 妙法蓮華經文句卷第七上, id: KR6d0014_T_007a-juan-end, juan_n: 007a, jhead: 妙法蓮華經文句卷第七上}
 metadata:
   title: 妙法蓮華經文句
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1718.xml
     old_id: T34n1718
-hash: sha256:1d93b077f2ff0b0508deef1b9d531bd07cafc8320e9d55f091c84648ff9ec453
+hash: sha256:af4736760380f776a572c96a6d63a462682df25c94f2fb1d69bedb122b870a5a

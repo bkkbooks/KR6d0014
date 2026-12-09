@@ -8,8 +8,8 @@ body:
   hash: sha256:9e6ba7d89def95198c2c3a4a1afabc434310005120feae6c1bd40bc152ca3a39
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經文句卷第七下, id: KR6d0014_T_007b-juan-start, juan_n: 007b, jhead: 妙法蓮華經文句卷第七下}
-  - {type: 品, offset: 7, content: 釋化城喻品, id: KR6d0014_T_007b-mulu-1, level: '1'}
-  - {type: 品, offset: 9579, content: 釋五百弟子受記品, id: KR6d0014_T_007b-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 7, content: 釋化城喻品, id: KR6d0014_T_007b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 9579, content: 釋五百弟子受記品, id: KR6d0014_T_007b-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 9579, content: '1', id: KR6d0014_T_007b-mulu-3, level: '2'}
   - {type: 'cbeta:juan-end', offset: 11079, content: 妙法蓮華經文句卷第七下, id: KR6d0014_T_007b-juan-end, juan_n: 007b, jhead: 妙法蓮華經文句卷第七下}
 metadata:
@@ -20,4 +20,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1718.xml
     old_id: T34n1718
-hash: sha256:63892d0548db330aaf2dc6647e1fd1d79faa2222afb56f15212d9f4790535f2c
+hash: sha256:cc8aa00ac0ac77dba4bc7e170cac49c8e82fe007637338adfe7950ea0128e291

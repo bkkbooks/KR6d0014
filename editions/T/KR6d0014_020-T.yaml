@@ -8,10 +8,10 @@ body:
   hash: sha256:13337cf577423e964ef98febc9462f7295d062810dfcd3b635a2e579754b6841
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經文句卷第十上, id: KR6d0014_T_010a-juan-start, juan_n: 010a, jhead: 妙法蓮華經文句卷第十上}
-  - {type: 品, offset: 1008, content: 釋分別功德品, id: KR6d0014_T_010a-mulu-1, level: '1'}
-  - {type: 品, offset: 4372, content: 釋隨喜功德品, id: KR6d0014_T_010a-mulu-2, level: '1'}
-  - {type: 品, offset: 5751, content: 釋法師功德品, id: KR6d0014_T_010a-mulu-3, level: '1'}
-  - {type: 品, offset: 7427, content: 釋常不輕菩薩品, id: KR6d0014_T_010a-mulu-4, level: '1'}
+  - {type: 'cbeta:mulu', offset: 1008, content: 釋分別功德品, id: KR6d0014_T_010a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 4372, content: 釋隨喜功德品, id: KR6d0014_T_010a-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 5751, content: 釋法師功德品, id: KR6d0014_T_010a-mulu-3, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7427, content: 釋常不輕菩薩品, id: KR6d0014_T_010a-mulu-4, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 8667, content: 妙法蓮華經文句卷第十上, id: KR6d0014_T_010a-juan-end, juan_n: 010a, jhead: 妙法蓮華經文句卷第十上}
 metadata:
   title: 妙法蓮華經文句
@@ -21,4 +21,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1718.xml
     old_id: T34n1718
-hash: sha256:27436281e184f9f83db40c87e3508fef55258d20247f94b0804dd9e3103444ae
+hash: sha256:4018fdaf31149480e5adce89026dc08b1a5ecd025a8c203d94a2dea287840628

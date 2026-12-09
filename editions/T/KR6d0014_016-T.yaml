@@ -8,8 +8,8 @@ body:
   hash: sha256:453328e14653d2da1162f4dfe2841138674ee9d4d49fcc691a4c8fbd93733481
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經文句卷第八上, id: KR6d0014_T_008a-juan-start, juan_n: 008a, jhead: 妙法蓮華經文句卷第八上}
-  - {type: 品, offset: 2127, content: 釋授學無學人記品, id: KR6d0014_T_008a-mulu-1, level: '1'}
-  - {type: 品, offset: 2658, content: 釋法師品, id: KR6d0014_T_008a-mulu-2, level: '1'}
+  - {type: 'cbeta:mulu', offset: 2127, content: 釋授學無學人記品, id: KR6d0014_T_008a-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 2658, content: 釋法師品, id: KR6d0014_T_008a-mulu-2, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 9461, content: 妙法蓮華經文句卷第八上, id: KR6d0014_T_008a-juan-end, juan_n: 008a, jhead: 妙法蓮華經文句卷第八上}
 metadata:
   title: 妙法蓮華經文句
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1718.xml
     old_id: T34n1718
-hash: sha256:b9ab954d09ac58eab31898020ae5db01edec3a121df49df8926b40ac53ee2389
+hash: sha256:59dcff6a6d409b81f94b847884249732a6cffd5b06c7b11e38f583b4c4f19f34

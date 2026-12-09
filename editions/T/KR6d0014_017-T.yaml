@@ -8,10 +8,10 @@ body:
   hash: sha256:cef3579a9028f3941760e908a42075205451d17b40b4ea252bc71949b3bb163f
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經文句卷第八下, id: KR6d0014_T_008b-juan-start, juan_n: 008b, jhead: 妙法蓮華經文句卷第八下}
-  - {type: 品, offset: 7, content: 釋見寶塔品, id: KR6d0014_T_008b-mulu-1, level: '1'}
-  - {type: 品, offset: 2773, content: 釋提婆達多品, id: KR6d0014_T_008b-mulu-2, level: '1'}
-  - {type: 品, offset: 6255, content: 釋持品, id: KR6d0014_T_008b-mulu-3, level: '1'}
-  - {type: 品, offset: 7527, content: 釋安樂行品, id: KR6d0014_T_008b-mulu-4, level: '1'}
+  - {type: 'cbeta:mulu', offset: 7, content: 釋見寶塔品, id: KR6d0014_T_008b-mulu-1, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 2773, content: 釋提婆達多品, id: KR6d0014_T_008b-mulu-2, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 6255, content: 釋持品, id: KR6d0014_T_008b-mulu-3, level: '1', mulu_type: 品}
+  - {type: 'cbeta:mulu', offset: 7527, content: 釋安樂行品, id: KR6d0014_T_008b-mulu-4, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 7527, content: '1', id: KR6d0014_T_008b-mulu-5, level: '2'}
   - {type: 'cbeta:juan-end', offset: 10723, content: 妙法蓮華經文句卷第八下, id: KR6d0014_T_008b-juan-end, juan_n: 008b, jhead: 妙法蓮華經文句卷第八下}
 metadata:
@@ -22,4 +22,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1718.xml
     old_id: T34n1718
-hash: sha256:e972c2d2539c5eec68d55b5b8a2e8455399962468afb0a36d8a81831c51ba135
+hash: sha256:910c8b7e6c680509f7eac02392015bf1172c085086f4e1d5cf65e1d2fc174689

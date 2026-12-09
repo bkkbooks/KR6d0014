@@ -8,7 +8,7 @@ body:
   hash: sha256:630756e7fdfe461f977574740bf54b3a18cc7f51b887569abeb5b7ae6930b278
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經文句卷第六上, id: KR6d0014_T_006a-juan-start, juan_n: 006a, jhead: 妙法蓮華經文句卷第六上}
-  - {type: 品, offset: 6578, content: 釋信解品, id: KR6d0014_T_006a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 6578, content: 釋信解品, id: KR6d0014_T_006a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:juan-end', offset: 10296, content: 妙法蓮華經文句卷第六上, id: KR6d0014_T_006a-juan-end, juan_n: 006a, jhead: 妙法蓮華經文句卷第六上}
 metadata:
   title: 妙法蓮華經文句
@@ -18,4 +18,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1718.xml
     old_id: T34n1718
-hash: sha256:e9109904b73d0abead6f5a63116b10550d0899a364e4697e248da9e41f02b1c5
+hash: sha256:971e8f267dfeb1ab66d4ca1ee1fd4f996ced627bda5fdccbf840ec9fce95e502

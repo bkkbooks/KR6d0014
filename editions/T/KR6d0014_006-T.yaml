@@ -8,7 +8,7 @@ body:
   hash: sha256:ed6682bed660f200330df572989c8453605529ec61511c106f6972530bb54e3b
   markers:
   - {type: 'cbeta:juan-start', offset: 0, content: 妙法蓮華經文句卷第三上, id: KR6d0014_T_003a-juan-start, juan_n: 003a, jhead: 妙法蓮華經文句卷第三上}
-  - {type: 品, offset: 8146, content: 釋方便品, id: KR6d0014_T_003a-mulu-1, level: '1'}
+  - {type: 'cbeta:mulu', offset: 8146, content: 釋方便品, id: KR6d0014_T_003a-mulu-1, level: '1', mulu_type: 品}
   - {type: 'cbeta:mulu', offset: 8146, content: '1', id: KR6d0014_T_003a-mulu-2, level: '2'}
   - {type: 'cbeta:juan-end', offset: 9717, content: 妙法蓮華經文句卷第三上, id: KR6d0014_T_003a-juan-end, juan_n: 003a, jhead: 妙法蓮華經文句卷第三上}
 metadata:
@@ -19,4 +19,4 @@ metadata:
     repository: cbeta
     path: /home/chris/src/xml-p5/T/T34/T34n1718.xml
     old_id: T34n1718
-hash: sha256:6a600d8a42969d300ce14758e7ad95b0efa33d5b0f9f28552a092ccdd78eb783
+hash: sha256:7a4a9bb0c2df56341c133f0c04a55526ff7f04369bb5934395d9749195ff26d2
